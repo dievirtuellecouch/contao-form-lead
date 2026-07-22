@@ -2,11 +2,11 @@
     "name": "dvc/contao-form-lead",
     "description": "Can be used to analyze form leads in Contao. Requires terminal42/notification_center for notifications.",
     "type": "contao-bundle",
-    "version": "2.0",
+    "version": "5.7.0",
     "require": {
-        "php": "^7.4 || ^8.3",
-        "contao/core-bundle": "^5.3",
-        "terminal42/notification_center": "^2"
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7",
+        "terminal42/notification_center": "^2.7"
     },
     "conflict": {
         "terminal42/notification_center": ">=3.0"

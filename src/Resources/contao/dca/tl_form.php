@@ -1,6 +1,7 @@
 <?php
 
 use Contao\CoreBundle\DataContainer\PaletteManipulator;
+use Terminal42\NotificationCenterBundle\EventListener\Backend\DataContainer\FormListener;
 
 $GLOBALS['TL_DCA']['tl_form']['fields']['leadNotification'] = [
     'exclude' => true,
@@ -10,7 +11,7 @@ $GLOBALS['TL_DCA']['tl_form']['fields']['leadNotification'] = [
         'chosen' => true,
         'tl_class' => 'w50'
     ],
-    'options_callback' => ['App\Dca\NcFormOptions', 'getNotificationChoices'],
+    'options_callback' => [FormListener::class, 'onNotificationOptionsCallback'],
     'sql' => [
         'type' => 'integer',
         'length' => '10',
