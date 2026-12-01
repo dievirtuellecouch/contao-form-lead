@@ -1,15 +1,12 @@
 {
     "name": "dvc/contao-form-lead",
-    "description": "Can be used to analyze form leads in Contao. Requires terminal42/notification_center for notifications.",
+    "description": "Logs form leads of Contao forms to a CSV file.",
     "type": "contao-bundle",
-    "version": "5.7.0",
+    "version": "5.7.1",
     "require": {
         "php": "^8.3",
         "contao/core-bundle": "^5.7",
-        "terminal42/notification_center": "^2.7"
-    },
-    "conflict": {
-        "terminal42/notification_center": ">=3.0"
+        "doctrine/dbal": "^3.7 || ^4.0"
     },
     "license": "LGPL-3.0-or-later",
     "authors": [

@@ -2,11 +2,11 @@
 <xliff version="1.1">
   <file source-language="de">
     <body>
-      <trans-unit id="tl_form.leadNotification.0">
-        <source>Lead-Benachrichtigung</source>
+      <trans-unit id="tl_form.addLead.0">
+        <source>Lead protokollieren</source>
       </trans-unit>
-      <trans-unit id="tl_form.leadNotification.1">
-        <source>Eine Benachrichtigung über einen Formular-Lead versenden.</source>
+      <trans-unit id="tl_form.addLead.1">
+        <source>Jedes Absenden mit Datum, Formular, Root-Seite und Seitenpfad in die Lead-CSV-Datei schreiben (Standard: files/_leads/form_leads.csv).</source>
       </trans-unit>
     </body>
   </file>

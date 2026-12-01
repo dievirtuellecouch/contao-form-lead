@@ -16,7 +16,6 @@ class Plugin implements BundlePluginInterface
             BundleConfig::create(FormLeadBundle::class)
                 ->setLoadAfter([
                     ContaoCoreBundle::class,
-                    'notification_center',
                 ])
         ];
     }

@@ -1,3 +1,7 @@
+parameters:
+  # Ziel der Lead-CSV relativ zum Projektverzeichnis, im Projekt per parameters überschreibbar
+  dvc_form_lead.file: 'files/_leads/form_leads.csv'
+
 services:
   _defaults:
     autowire: true

@@ -2,11 +2,11 @@
 <xliff version="1.1">
   <file source-language="en">
     <body>
-      <trans-unit id="tl_form.leadNotification.0">
-        <source>Lead Notification</source>
+      <trans-unit id="tl_form.addLead.0">
+        <source>Log lead</source>
       </trans-unit>
-      <trans-unit id="tl_form.leadNotification.1">
-        <source>Send a notification about a form lead.</source>
+      <trans-unit id="tl_form.addLead.1">
+        <source>Append date, form, root page and page path of every submission to the lead CSV file (default: files/_leads/form_leads.csv).</source>
       </trans-unit>
     </body>
   </file>
